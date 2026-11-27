@@ -1,0 +1,14 @@
+# Personal learning files (kept local, not part of the template)
+MY_PLANS.md
+LEARNING_ROADMAP.md
+DAILY_PROGRESS.md
+LEARNING_NOTES.md
+INTERVIEW_PREP.md
+DSA_TRACKER.md
+PROJECT_PROGRESS.md
+Assessment.js
+Assessment.ts
+exercises/
+demos/
+projects/
+.claude/settings.local.json

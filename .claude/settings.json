@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '[Learning repo] New session. If the user message is about learning, run the start-session skill: read the last entry of DAILY_PROGRESS.md and finish pending work before the next lesson. Follow the Automatic lesson lifecycle in CLAUDE.md, and run end-session when the lesson ends or the user stops.'"
+          }
+        ]
+      }
+    ]
+  }
+}
